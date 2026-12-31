@@ -2,8 +2,8 @@
 
 
 
-- 🔭 I’m currently working on a social media app project and its components during my internship.
-- 🌱 I’m currently learning advanced C# scripting for Unity, procedural mesh generation, and the dark arts of Shaders.
+- 🔭 I’m currently seeking work in IT Support, Quality Assurance, or Networking roles.
+- 🌱 I’m currently learning advanced C# scripting for Unity, fundamentals in Networking, and the dark arts of cybersecurity.
 - 👯 I’m looking to collaborate on any open-source projects involving character rigging or environmental storytelling.
 - 🤔 I’m looking for help with optimizing draw calls and mobile performance for high-fidelity assets.
 - 💬 Ask me about ...
